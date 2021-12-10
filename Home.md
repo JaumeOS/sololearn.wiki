@@ -2,23 +2,32 @@
 
 Profile and java course completed:
 
-![profile](https://drive.google.com/file/d/1G6M8E2gCGY6XPK0G1VKNRur1ua_qeXJF/view?usp=sharing)
-![javacourse](https://drive.google.com/file/d/1PusMRv5z8E0-qPwXfj50MP58sNJhhbdJ/view?usp=sharing)
+![profile](https://gyazo.com/d5ab4e397f2a1472a2a7de98c40bc636)
+![javacourse](https://gyazo.com/b78ab41d0fd1c9e46ce7f985f978b8b6)
 
 Challenges won, historial and questions wrong:
 
-![challengewon1](https://drive.google.com/file/d/11CV53rNGF_C63S1bIs5ROgFFfvmMf1pm/view?usp=sharing)
-![questions](https://drive.google.com/file/d/11dDnRScjvbb0PQmerS8J8b9HN0hPYx6l/view?usp=sharing)
-![questions](https://drive.google.com/file/d/132ksLj6TF9e-wO4uAjT1KuUy7TaedWnq/view?usp=sharing)
-![questions](https://drive.google.com/file/d/19rzgGokYx2W5INEI6HUAbbdTNYNDjZSc/view?usp=sharing)
-![questions](https://drive.google.com/file/d/19v_rR3lVF5yZIm4g06xutAbB7heyhdsb/view?usp=sharing)
-![questions](https://drive.google.com/file/d/1DGAdSBEeQvpxJhFHTD1-MAk2q9XloLoO/view?usp=sharing)
-![historial1](https://drive.google.com/file/d/1F20nAADUm1UHpJAtwrZ52N1XFQhNGfAV/view?usp=sharing)
-![challengewon2](https://drive.google.com/file/d/1NrjE_pNYVLne4PDmpHcKpDFXY4EeuObO/view?usp=sharing)
-![questions](https://drive.google.com/file/d/1OY2uLTy7Hxy2qslifd_Hq9rT1_yCY54G/view?usp=sharing)
-![historial](https://drive.google.com/file/d/1Pwmu6pV6XGbnTgo-YncRjrwiqczF5Aok/view?usp=sharing)
-![historial](https://drive.google.com/file/d/1RocWtx9O7eOi0vWu_7QNxDKOj24mY37f/view?usp=sharing)
-![questions](https://drive.google.com/file/d/1ZsWM2hicCf0MBaqWCVuoMiWjY8y2_xWQ/view?usp=sharing)
-![questions](https://drive.google.com/file/d/1aKXY_JAUnx7Kxc7toe623SeOdsjgmFSG/view?usp=sharing)
-![questions](https://drive.google.com/file/d/1bQsT3Hh_gWUrQzUNP-5sQZ7O3Jei2UzN/view?usp=sharing)
-![questions](https://drive.google.com/file/d/1dSVJEODUaBEVUfypikEpTP17679wnNqd/view?usp=sharing)
+Challenge 1:
+![challengewon1](https://gyazo.com/d28d7442df461517993ed248afb86ebe)
+
+Questions:
+![questions](https://gyazo.com/83e9a4b2f1e597b73d30e65ce4a4e23a)
+![questions](https://gyazo.com/828bd2c027e3103b6ec47ce5fbe87f35)
+![questions](https://gyazo.com/82ff9ed5183392e28afa89b34709c2cd)
+![questions](https://gyazo.com/67ad2adbe4fd747f7e75d9b0e913ea29)
+![questions](https://gyazo.com/be55bad8acb5360fe43bc7e8800ab7b1)
+
+Challenge 2:
+![challengewon2](https://gyazo.com/5688e092d87aac484ab559c5b5516f3a)
+
+Questions:
+![questions](https://gyazo.com/95180be679bb9cc1744c0b030c7805fc)
+![questions](https://gyazo.com/3e97cb9f8db17a6571d0e064da5be91c)
+![questions](https://gyazo.com/3eb38856beb11538641c70d86c93d474)
+![questions](https://gyazo.com/8d373f44e7e171adc17b34f31e6ba715)
+![questions](https://gyazo.com/b034667298c706e0c112b700d616ca4a)
+
+Historial:
+![historial](https://gyazo.com/1e7da1214218164968d2b8c6456d0730)
+![historial](https://gyazo.com/405ccdfc035e8b1c305066a798db8cc3)
+![historial](https://gyazo.com/c6130e5cfb7666588e67e96f06022fdf)
