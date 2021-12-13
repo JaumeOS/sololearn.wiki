@@ -2,6 +2,7 @@
 
 Profile and java course completed:
 
+[[https://gyazo.com/b78ab41d0fd1c9e46ce7f985f978b8b6]]
 [profile](![image](https://gyazo.com/d5ab4e397f2a1472a2a7de98c40bc636))
 [javacourse](https://gyazo.com/b78ab41d0fd1c9e46ce7f985f978b8b6)
 
