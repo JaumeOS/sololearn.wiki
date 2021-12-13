@@ -2,13 +2,13 @@
 
 Profile and java course completed:
 
-[profile](https://gyazo.com/d5ab4e397f2a1472a2a7de98c40bc636)
-![javacourse](https://gyazo.com/b78ab41d0fd1c9e46ce7f985f978b8b6)
+[profile](![image](https://gyazo.com/d5ab4e397f2a1472a2a7de98c40bc636))
+[javacourse](https://gyazo.com/b78ab41d0fd1c9e46ce7f985f978b8b6)
 
 Challenges won, historial and questions wrong:
 
 Challenge 1:
-![challengewon1](https://gyazo.com/d28d7442df461517993ed248afb86ebe)
+[challengewon1](https://gyazo.com/d28d7442df461517993ed248afb86ebe)
 
 Questions:
 ![questions](https://gyazo.com/83e9a4b2f1e597b73d30e65ce4a4e23a)
