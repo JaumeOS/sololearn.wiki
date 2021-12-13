@@ -28,7 +28,6 @@ Questions:
 ![questions](https://i.gyazo.com/95180be679bb9cc1744c0b030c7805fc.png)
 ![questions](https://i.gyazo.com/3e97cb9f8db17a6571d0e064da5be91c.png)
 ![questions](https://i.gyazo.com/3eb38856beb11538641c70d86c93d474.png)
-![question](https://i.gyazo.com/3e97cb9f8db17a6571d0e064da5be91c.png)
 ![questions](https://i.gyazo.com/8d373f44e7e171adc17b34f31e6ba715.png)
 ![questions](https://i.gyazo.com/b034667298c706e0c112b700d616ca4a.png)
 
