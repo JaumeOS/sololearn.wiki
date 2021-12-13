@@ -13,7 +13,11 @@ Challenge 1:
 
 Questions:
 
-![questions](https://i.gyazo.com/83e9a4b2f1e597b73d30e65ce4a4e23a.png)![questions](https://i.gyazo.com/828bd2c027e3103b6ec47ce5fbe87f35.png)![questions](https://i.gyazo.com/82ff9ed5183392e28afa89b34709c2cd.png)![questions](https://i.gyazo.com/67ad2adbe4fd747f7e75d9b0e913ea29.png)![questions](https://i.gyazo.com/be55bad8acb5360fe43bc7e8800ab7b1.png)
+![questions](https://i.gyazo.com/83e9a4b2f1e597b73d30e65ce4a4e23a.png)
+![questions](https://i.gyazo.com/828bd2c027e3103b6ec47ce5fbe87f35.png)
+![questions](https://i.gyazo.com/82ff9ed5183392e28afa89b34709c2cd.png)
+![questions](https://i.gyazo.com/67ad2adbe4fd747f7e75d9b0e913ea29.png)
+![questions](https://i.gyazo.com/be55bad8acb5360fe43bc7e8800ab7b1.png)
 
 Challenge 2:
 
