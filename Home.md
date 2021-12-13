@@ -34,6 +34,6 @@ Questions:
 
 Historial:
 
-![historial](https://i.gyazo.com/1e7da1214218164968d2b8c6456d0730)
-![historial](https://i.gyazo.com/405ccdfc035e8b1c305066a798db8cc3)
-![historial](https://i.gyazo.com/c6130e5cfb7666588e67e96f06022fdf)
+![historial](https://i.gyazo.com/1e7da1214218164968d2b8c6456d0730.png)
+![historial](https://i.gyazo.com/405ccdfc035e8b1c305066a798db8cc3.png)
+![historial](https://i.gyazo.com/c6130e5cfb7666588e67e96f06022fdf.png)
