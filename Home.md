@@ -12,6 +12,7 @@ Challenge 1:
 ![challengewon1](https://i.gyazo.com/d28d7442df461517993ed248afb86ebe.png)
 
 Questions:
+
 ![questions](https://i.gyazo.com/83e9a4b2f1e597b73d30e65ce4a4e23a.png)
 ![questions](https://i.gyazo.com/828bd2c027e3103b6ec47ce5fbe87f35.png)
 ![questions](https://i.gyazo.com/82ff9ed5183392e28afa89b34709c2cd.png)
@@ -33,6 +34,6 @@ Questions:
 
 Historial:
 
-[historial](https://gyazo.com/1e7da1214218164968d2b8c6456d0730)
-[historial](https://gyazo.com/405ccdfc035e8b1c305066a798db8cc3)
-[historial](https://gyazo.com/c6130e5cfb7666588e67e96f06022fdf)
+![historial](https://i.gyazo.com/1e7da1214218164968d2b8c6456d0730)
+![historial](https://i.gyazo.com/405ccdfc035e8b1c305066a798db8cc3)
+![historial](https://i.gyazo.com/c6130e5cfb7666588e67e96f06022fdf)
